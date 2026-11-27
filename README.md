@@ -57,4 +57,4 @@ My approach focuses on attention to detail, linguistic accuracy, consistency, an
 
 ---
 
-All examples in this repository are original demonstrations created for portfolio purposes. No confidential client data or proprietary project materials are included.
+All examples in this repository are original demonstrations created for portfolio purposes. No confidential client data or proprietary project materials are included!
